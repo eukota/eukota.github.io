@@ -34,6 +34,7 @@ nav:
     - Family: personal/family.md
 - Sites: sites/sites.md
 - Engineering:
+    - engineering/index.md
     - AI: ai/index.md
     - UCSC Courses: engineering/ucsc_courses.md
     - HSU Courses: engineering/hsu_courses.md
@@ -51,7 +52,7 @@ nav:
     - MkDocs: engineering/mkdocs.md
     - Markdown Cheatsheet: engineering/markdown_sample.md
 - Intentional Documentation:
-    - Intentional Documentation: documentation/intentional_documentation.md
+    - documentation/index.md
     - Per Page:
         - Page Tree: documentation/per_page/page_tree.md
         - Table of Contents: documentation/per_page/toc.md
@@ -133,4 +134,12 @@ extra:
 plugins:
     - search
     - glightbox
+    # Keep the old Intentional Documentation URL working
+    - redirects:
+        redirect_maps:
+            documentation/intentional_documentation.md: documentation/index.md
+    # "Last update" date at the bottom of each page, from git history (CI must check out full history)
+    - git-revision-date-localized:
+        type: date
+        fallback_to_build_date: true
     #- table-reader
