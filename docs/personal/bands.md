@@ -20,6 +20,13 @@
 * **[Abilene Pipers](http://abilenepipers.org/)** - Great Highland Bagpipes, 2010-2013
 * **Sticker Pickers** - Rhythm Guitar, 2010-2011
 
-## Seattle, WA 2013-Present
+## Seattle, WA 2013-2025
 
 * **[Washington Scottish Pipe Band](https://washingtonscottish.com/)** - Great Highland Bagpipes, 2013-2015
+
+## Arcata, CA 2025-Present
+
+* **[Crab Grass Band](https://www.instagram.com/crabgrassband/?hl=en)** - Trombone
+* **[Humboldt Firkin Tappers](http://firkintappers.com/)** - Trombone
+* **Dirty Derby Blowhards**
+* **Royal Kinetic Madness Band**
